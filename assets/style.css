@@ -1,0 +1,60 @@
+:root {
+  color-scheme: light;
+  --bg: #faf7f2;
+  --ink: #28231f;
+  --muted: #746b62;
+  --line: #eadfd0;
+  --card: #fffdf9;
+  --accent: #c2703d;
+  --accent-soft: #fbefe5;
+  --green: #2f8a57;
+  --red: #c64a32;
+  --amber: #b27a22;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: radial-gradient(circle at top right, #fff2df 0, transparent 35%), var(--bg); color: var(--ink); }
+.shell { width: min(1180px, calc(100vw - 36px)); margin: 0 auto; padding: 52px 0 70px; }
+.hero { display: grid; grid-template-columns: 1fr 330px; gap: 28px; align-items: stretch; margin-bottom: 28px; }
+.eyebrow { margin: 0 0 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); font-weight: 800; }
+h1 { margin: 0; font-size: clamp(42px, 6vw, 76px); letter-spacing: -0.06em; line-height: 1.03; }
+.lead { max-width: 780px; margin: 20px 0 0; color: var(--muted); font-size: 22px; line-height: 1.7; font-weight: 600; }
+.hero-card, .panel, .card { border: 1px solid var(--line); border-radius: 26px; background: rgba(255,253,249,.9); box-shadow: 0 18px 50px rgba(128, 92, 49, .08); }
+.hero-card { padding: 28px; display: flex; flex-direction: column; justify-content: center; }
+.hero-card span { color: var(--accent); font-weight: 800; font-size: 18px; }
+.hero-card strong { margin-top: 8px; font-size: 34px; line-height: 1.18; }
+.hero-card p { margin: 16px 0 0; color: var(--muted); line-height: 1.6; font-weight: 600; }
+.panel { padding: 26px; margin-bottom: 24px; }
+.panel-head { display: flex; justify-content: space-between; gap: 18px; align-items: center; margin-bottom: 22px; }
+h2 { margin: 0; font-size: 28px; letter-spacing: -0.03em; }
+button { border: 0; border-radius: 999px; padding: 12px 18px; background: var(--ink); color: white; font-weight: 800; cursor: pointer; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+label { color: var(--muted); font-size: 14px; font-weight: 800; }
+input { width: 100%; margin-top: 8px; border: 1px solid var(--line); border-radius: 16px; background: white; padding: 14px 15px; font-size: 18px; font-weight: 800; color: var(--ink); outline: none; }
+input:focus { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(194,112,61,.12); }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 24px; }
+.card { padding: 26px; min-height: 410px; }
+.card.accent { background: linear-gradient(180deg, #fffdf9 0%, var(--accent-soft) 100%); }
+.label { margin: 0 0 10px; color: var(--accent); font-weight: 900; letter-spacing: .12em; font-size: 13px; }
+h3 { margin: 0 0 22px; min-height: 70px; font-size: 28px; line-height: 1.25; letter-spacing: -0.04em; }
+.metric { display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-top: 1px solid var(--line); align-items: baseline; }
+.metric span { color: var(--muted); font-weight: 700; }
+.metric strong { font-size: 22px; white-space: nowrap; }
+.positive { color: var(--green); }
+.negative { color: var(--red); }
+.neutral { color: var(--amber); }
+.hint { margin: 18px 0 0; color: var(--muted); line-height: 1.7; font-weight: 600; }
+.box-inputs { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 10px; margin-bottom: 4px; }
+.box-inputs input { font-size: 15px; padding: 12px; }
+.explain { margin-top: 0; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 20px; }
+.steps div { background: #fff7ee; border: 1px solid #f1ddc4; border-radius: 20px; padding: 22px; }
+.steps span { display: inline-flex; width: 42px; height: 42px; align-items: center; justify-content: center; border-radius: 14px; background: var(--ink); color: #fff7ee; font-weight: 900; }
+.steps b { display: block; margin-top: 16px; font-size: 22px; }
+.steps p { color: var(--muted); line-height: 1.65; font-weight: 600; margin-bottom: 0; }
+@media (max-width: 900px) {
+  .hero, .cards, .grid, .steps { grid-template-columns: 1fr; }
+  .hero-card { min-height: 180px; }
+  .panel-head { align-items: flex-start; flex-direction: column; }
+}
